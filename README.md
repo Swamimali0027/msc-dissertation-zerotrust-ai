@@ -1,1 +1,1 @@
-# msc-dissertation-zerotrust-ai
+# Msc-dissertation-zerotrust-ai
